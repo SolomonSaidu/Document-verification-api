@@ -2,7 +2,7 @@
 
 An API-first document verification system that helps businesses verify customer documents using AI-powered data extraction and application-level validation rules.
 
-## About the Project
+## About the Project:
 
 The **Document Verification API (DVA)** is an API-first application designed to help businesses automate parts of their document verification workflow. It supports documents such as bank statements, electricity bills, water bills, and other utility documents.
 
