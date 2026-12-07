@@ -12,7 +12,7 @@ The current implementation supports a limited number of document types, but its 
 
 One of the key features is **asynchronous document processing**. Clients can submit verification requests without waiting for the entire verification process to finish. Requests are queued and processed in the background, allowing clients to check their verification status separately.
 
-## Why I Built DVA
+## Why I Built DVA:
 
 I came up with the idea for DVA while working at a fintech company.
 
