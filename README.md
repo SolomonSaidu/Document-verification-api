@@ -24,7 +24,7 @@ That experience inspired me to build DVA: a project exploring how document proce
 
 DVA is currently API-first, with plans to expand its functionality and introduce a dashboard in the future.
 
-## Features
+## Features:
 
 - **User authentication:** Register and log in to access protected endpoints.
 - **API key management:** Create API keys for authenticating verification requests.
@@ -34,7 +34,7 @@ DVA is currently API-first, with plans to expand its functionality and introduce
 - **Verification status tracking:** Check the status and outcome of submitted requests.
 - **Automated tests:** Test API endpoints and verification logic.
 
-## Tech Stack
+## Tech Stack:
 
 The project uses the following technologies:
 
@@ -65,7 +65,7 @@ The exact verification outcome depends on the implemented validation rules. AI e
 
 ## Getting Started
 
-### Prerequisites
+### Prerequisites:
 
 Before running DVA locally, make sure you have:
 
