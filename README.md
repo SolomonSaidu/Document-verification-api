@@ -49,7 +49,7 @@ The project uses the following technologies:
 - **Vitest** — Automated testing
 - **Supertest** — HTTP endpoint testing
 
-## How It Works
+## How It Works:
 
 The general verification workflow is:
 
