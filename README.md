@@ -313,7 +313,7 @@ DVA is an ongoing learning and development project. Planned improvements include
 - Improving API key management and related security features.
 - Building a frontend dashboard with verification history, API key management, and other useful tools.
 
-## Contributing and Feedback
+## Contributing and Feedback:
 
 If you have questions about the codebase, architecture, implementation, or business use cases, feel free to reach out.
 
