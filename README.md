@@ -74,7 +74,7 @@ Before running DVA locally, make sure you have:
 - Redis available
 - The required credentials for the external services used by the application
 
-### Installation
+### Installation:
 
 **1. Clone the repository**
 
@@ -128,7 +128,7 @@ The following examples use the deployed API.
 https://document-verification-api-2j83.onrender.com/api/v1
 ```
 
-### 1. Register a User
+### 1. Register a User:
 
 Creates a user account.
 
