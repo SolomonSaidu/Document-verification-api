@@ -303,7 +303,7 @@ The following screenshot illustrates the local development setup.
     - `fig-8.png` — Verification status
     - `fig-9.png` — Automated test results
 
-## Future Improvements
+## Future Improvements:
 
 DVA is an ongoing learning and development project. Planned improvements include:
 
