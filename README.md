@@ -241,7 +241,7 @@ Provide the request information required by the endpoint to check its status. Re
 
 > **Note:** The examples above use the deployed API. When running the project locally, use your local server URL instead. Protect your API keys and authentication tokens.
 
-## Testing
+## Testing:
 
 Automated tests were written using Vitest and Supertest.
 
